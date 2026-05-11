@@ -22,9 +22,10 @@ public class App extends Application {
         FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/estudiante.fxml"));
         Parent root = loader.load();
         Scene scene = new Scene(root);
-        stage.setTitle("Padrón de Estudiantes - Registro");
+        stage.setTitle("Padrón de Estudiantes - Micronaut & H2");
         stage.setScene(scene);
         stage.show();
+
     }
 
 
