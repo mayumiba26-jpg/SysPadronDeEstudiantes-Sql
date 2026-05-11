@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<HBox spacing="20" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="pe.edu.upeu.controller.EstudianteController">
+    <padding><Insets top="20" right="20" bottom="20" left="20"/></padding>
+
+    <VBox spacing="10" prefWidth="300">
+        <Label text="DATOS DEL ESTUDIANTE" style="-fx-font-weight: bold;"/>
+        <TextField fx:id="txtCurp" promptText="CURP"/>
+
+        <TextField fx:id="txtNombre" promptText="Nombre Completo"/>
+        <ComboBox fx:id="cbNivel" promptText="Nivel Educativo" prefWidth="300"/>
+        <TextField fx:id="txtEscuela" promptText="Escuela de Procedencia"/>
+        <TextField fx:id="txtTutor" promptText="Nombre del Tutor"/>
+        <TextField fx:id="txtTelefono" promptText="Teléfono del Tutor"/>
+
+        <HBox spacing="10">
+            <Button fx:id="btnGuardar" text="Guardar" onAction="#accionGuardar" prefWidth="80"
+                    style="-fx-background-color: #2e7d32; -fx-text-fill: white; -fx-font-weight: bold; -fx-cursor: hand;"/>
+
+            <Button fx:id="btnActualizar" text="Actualizar" onAction="#handleActualizar" prefWidth="80"
+                    style="-fx-background-color: #0275d8; -fx-text-fill: white; -fx-font-weight: bold; -fx-cursor: hand;"/>
+
+            <Button fx:id="btnEliminar" text="Eliminar" onAction="#accionEliminar" prefWidth="80"
+                    style="-fx-background-color: #d9534f; -fx-text-fill: white; -fx-font-weight: bold; -fx-cursor: hand;"/>
+
+            <Button fx:id="btnLimpiar" text="Limpiar" onAction="#limpiar" prefWidth="80"
+                    style="-fx-background-color: #6c757d; -fx-text-fill: white; -fx-cursor: hand;"/>
+        </HBox>
+    </VBox>
+
+    <VBox spacing="10" HBox.hgrow="ALWAYS">
+        <Label text="Buscar Estudiante:"/>
+        <TextField fx:id="txtBuscar"/>
+        <TableView fx:id="tablaEstudiantes" VBox.vgrow="ALWAYS">
+            <columns>
+                <TableColumn fx:id="colCurp" text="CURP" prefWidth="100"/>
+                <TableColumn fx:id="colNombre" text="Nombre" prefWidth="200"/>
+                <TableColumn fx:id="colNivel" text="Nivel" prefWidth="100"/>
+            </columns>
+        </TableView>
+    </VBox>
+</HBox>
